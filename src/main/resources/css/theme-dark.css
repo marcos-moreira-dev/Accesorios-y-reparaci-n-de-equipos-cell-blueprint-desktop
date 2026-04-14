@@ -1,0 +1,37 @@
+.root,
+.app-root {
+  -fx-font-family: "Segoe UI";
+
+  -app-color-bg-canvas: #1a1d23;
+  -app-color-bg-surface: #242830;
+  -app-color-bg-surface-muted: #2c3038;
+  -app-color-bg-sunken: #1e2127;
+
+  -app-color-border-subtle: #3a3f48;
+  -app-color-border-strong: #4a5060;
+
+  -app-color-text-primary: #e8eaed;
+  -app-color-text-secondary: #9aa0ab;
+  -app-color-text-muted: #6b7280;
+  -app-color-text-on-primary: #ffffff;
+
+  -app-color-primary: #4a90b8;
+  -app-color-primary-dark: #3a7a9e;
+  -app-color-primary-hover: #5aa0c8;
+  -app-color-primary-pressed: #3a7090;
+  -app-color-primary-soft: rgba(74, 144, 184, 0.15);
+
+  -app-color-success: #5dae7b;
+  -app-color-warning: #d4a04a;
+  -app-color-danger: #c46a6a;
+  -app-color-info: #5aa0c8;
+
+  -app-color-sidebar: #1e2127;
+  -app-color-sidebar-hover: #2c3038;
+  -app-color-sidebar-active: #3a3f48;
+  -app-color-text-on-sidebar: #9aa0ab;
+
+  -app-radius-sm: 4px;
+  -app-radius-md: 6px;
+  -app-radius-lg: 8px;
+}

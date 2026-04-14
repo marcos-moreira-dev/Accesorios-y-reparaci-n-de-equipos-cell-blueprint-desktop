@@ -1,0 +1,216 @@
+.button,
+.app-button {
+  -fx-background-color: -app-color-bg-surface;
+  -fx-border-color: -app-color-border-subtle;
+  -fx-border-width: 1px;
+  -fx-border-radius: 6px;
+  -fx-background-radius: 6px;
+  -fx-padding: 8px 16px 8px 16px;
+  -fx-text-fill: -app-color-text-primary;
+  -fx-cursor: hand;
+  -fx-font-size: 13px;
+}
+
+.button:hover,
+.app-button:hover {
+  -fx-border-color: -app-color-primary;
+  -fx-background-color: derive(-app-color-bg-surface, -3%);
+}
+
+.button:focused,
+.app-button:focused,
+.text-field:focused,
+.combo-box:focused,
+.toggle-button:focused {
+  -fx-border-color: -app-color-primary;
+  -fx-effect: dropshadow(gaussian, rgba(43, 91, 110, 0.15), 4px, 0px, 0px, 0px);
+}
+
+.app-button.variant-primary {
+  -fx-background-color: -app-color-primary;
+  -fx-border-color: -app-color-primary;
+  -fx-text-fill: -app-color-text-on-primary;
+  -fx-font-weight: bold;
+}
+
+.app-button.variant-primary:hover {
+  -fx-background-color: -app-color-primary-dark;
+  -fx-border-color: -app-color-primary-dark;
+}
+
+.app-button.variant-secondary {
+  -fx-background-color: -app-color-bg-surface;
+}
+
+.app-button.variant-ghost,
+.app-button.variant-toolbar,
+.app-button.variant-icon {
+  -fx-background-color: transparent;
+  -fx-border-color: transparent;
+}
+
+.app-button.variant-ghost:hover,
+.app-button.variant-toolbar:hover {
+  -fx-background-color: -app-color-bg-surface-muted;
+  -fx-border-color: -app-color-border-subtle;
+}
+
+.app-button.variant-danger {
+  -fx-background-color: -app-color-danger;
+  -fx-border-color: -app-color-danger;
+  -fx-text-fill: -app-color-text-on-primary;
+  -fx-font-weight: bold;
+}
+
+.app-button.variant-danger:hover {
+  -fx-background-color: derive(-app-color-danger, -10%);
+  -fx-border-color: derive(-app-color-danger, -10%);
+}
+
+.text-field,
+.app-text-field,
+.combo-box,
+.app-combo-box,
+.date-picker,
+.app-date-picker,
+.text-area,
+.app-text-area,
+.toggle-button,
+.app-toggle-button {
+  -fx-background-color: -app-color-bg-surface;
+  -fx-border-color: -app-color-border-subtle;
+  -fx-border-width: 1px;
+  -fx-border-radius: 6px;
+  -fx-background-radius: 6px;
+  -fx-text-fill: -app-color-text-primary;
+  -fx-font-size: 13px;
+}
+
+.text-field,
+.app-text-field,
+.combo-box,
+.app-combo-box,
+.date-picker,
+.app-date-picker,
+.text-area,
+.app-text-area {
+  -fx-padding: 7px 12px 7px 12px;
+}
+
+.text-field:hover,
+.app-text-field:hover,
+.combo-box:hover,
+.app-combo-box:hover,
+.date-picker:hover,
+.app-date-picker:hover {
+  -fx-border-color: -app-color-primary;
+}
+
+.text-area,
+.app-text-area {
+  -fx-background-insets: 0px;
+}
+
+.toggle-button,
+.app-toggle-button {
+  -fx-padding: 7px 14px 7px 14px;
+}
+
+.toggle-button:hover,
+.app-toggle-button:hover {
+  -fx-border-color: -app-color-primary;
+}
+
+.toggle-button:selected,
+.app-toggle-button:selected {
+  -fx-background-color: -app-color-primary;
+  -fx-border-color: -app-color-primary;
+  -fx-text-fill: -app-color-text-on-primary;
+  -fx-font-weight: bold;
+}
+
+.check-box,
+.app-check-box,
+.radio-button,
+.app-radio-button {
+  -fx-text-fill: -app-color-text-primary;
+  -fx-font-size: 13px;
+  -fx-cursor: hand;
+}
+
+.check-box .box,
+.app-check-box .box {
+  -fx-background-color: -app-color-bg-surface;
+  -fx-border-color: -app-color-border-strong;
+  -fx-border-width: 1.5px;
+  -fx-border-radius: 4px;
+  -fx-background-radius: 4px;
+}
+
+.check-box:hover .box,
+.app-check-box:hover .box {
+  -fx-border-color: -app-color-primary;
+}
+
+.check-box:selected .box,
+.app-check-box:selected .box {
+  -fx-background-color: -app-color-primary;
+  -fx-border-color: -app-color-primary;
+}
+
+.check-box .mark,
+.app-check-box .mark {
+  -fx-background-color: transparent;
+}
+
+.check-box:selected .mark,
+.app-check-box:selected .mark {
+  -fx-background-color: -app-color-text-on-primary;
+}
+
+.app-icon-button {
+  -fx-padding: 8px 10px 8px 10px;
+}
+
+.app-search-field {
+  -fx-prompt-text-fill: -app-color-text-muted;
+}
+
+.app-form-field {
+  -fx-padding: 0px;
+}
+
+.app-form-label {
+  -fx-font-size: 12px;
+  -fx-font-weight: bold;
+  -fx-text-fill: -app-color-text-primary;
+}
+
+.app-form-helper {
+  -fx-font-size: 11px;
+  -fx-text-fill: -app-color-text-secondary;
+}
+
+.app-form-error {
+  -fx-font-size: 11px;
+  -fx-text-fill: -app-color-danger;
+  -fx-padding: 2px 0px 0px 0px;
+}
+
+.text-field.validation-error,
+.app-text-field.validation-error,
+.combo-box.validation-error,
+.app-combo-box.validation-error,
+.text-area.validation-error,
+.app-text-area.validation-error {
+  -fx-border-color: -app-color-danger;
+  -fx-border-width: 1.5px;
+}
+
+.text-field.validation-error:focused,
+.app-text-field.validation-error:focused,
+.combo-box.validation-error:focused,
+.app-combo-box.validation-error:focused {
+  -fx-border-color: -app-color-danger;
+  -fx-effect: dropshadow(gaussian, rgba(185, 74, 72, 0.2), 4px, 0px, 0px, 0px);
+}

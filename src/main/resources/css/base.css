@@ -1,0 +1,37 @@
+.app-root {
+  -fx-background-color: -app-color-bg-canvas;
+}
+
+.scroll-pane {
+  -fx-background-color: transparent;
+  -fx-background-insets: 0px;
+  -fx-padding: 0px;
+}
+
+.scroll-pane > .viewport {
+  -fx-background-color: transparent;
+}
+
+.separator .line {
+  -fx-border-color: -app-color-border-subtle;
+}
+
+.section-card {
+  -fx-background-color: -app-color-bg-surface;
+  -fx-border-color: -app-color-border-subtle;
+  -fx-border-width: 1px;
+  -fx-border-radius: 8px;
+  -fx-background-radius: 8px;
+  -fx-padding: 16px;
+}
+
+.section-card-title {
+  -fx-font-size: 14px;
+  -fx-font-weight: bold;
+  -fx-text-fill: -app-color-text-primary;
+}
+
+.section-card-text {
+  -fx-font-size: 12px;
+  -fx-text-fill: -app-color-text-secondary;
+}

@@ -1,0 +1,8 @@
+.app-root {
+  -fx-background-color: -app-color-bg-canvas;
+  -fx-text-fill: -app-color-text-primary;
+}
+
+.label {
+  -fx-text-fill: -app-color-text-primary;
+}

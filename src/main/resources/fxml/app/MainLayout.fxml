@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.marcosmoreira.appdemo.app.MainLayoutController"
+            styleClass="app-root">
+
+    <left>
+        <VBox spacing="0" styleClass="sidebar" BorderPane.alignment="CENTER_LEFT">
+            <VBox spacing="4" styleClass="sidebar-brand-box">
+                <padding>
+                    <Insets top="20" right="16" bottom="16" left="16"/>
+                </padding>
+                <Label text="AppDemo" styleClass="sidebar-brand-title"/>
+                <Label text="Demo Desktop JavaFX" styleClass="sidebar-brand-subtitle"/>
+            </VBox>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED" styleClass="sidebar-scroll" VBox.vgrow="ALWAYS">
+                <content>
+                    <VBox fx:id="sidebarSectionsContainer" spacing="10" styleClass="sidebar-sections">
+                        <padding>
+                            <Insets top="16" right="12" bottom="16" left="12"/>
+                        </padding>
+                    </VBox>
+                </content>
+            </ScrollPane>
+        </VBox>
+    </left>
+
+    <top>
+        <HBox spacing="16" alignment="CENTER_LEFT" styleClass="topbar" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="16" right="20" bottom="16" left="20"/>
+            </padding>
+
+            <VBox spacing="2" HBox.hgrow="ALWAYS">
+                <Label fx:id="moduleTitleLabel" text="Inicio" styleClass="topbar-title"/>
+                <Label fx:id="moduleSubtitleLabel" text="Resumen operativo del negocio y del dia" styleClass="topbar-subtitle"/>
+            </VBox>
+
+            <VBox spacing="2" alignment="CENTER_RIGHT">
+                <Label text="Sucursal" styleClass="topbar-meta-label"/>
+                <Label fx:id="currentSucursalLabel" text="Centro" styleClass="topbar-meta-value"/>
+            </VBox>
+
+            <Label fx:id="demoModeLabel" text="DEMO ACTIVA" styleClass="demo-pill"/>
+
+            <VBox spacing="2" alignment="CENTER_RIGHT">
+                <Label text="Usuario" styleClass="topbar-meta-label"/>
+                <Label fx:id="currentUserLabel" text="Ana Ruiz" styleClass="topbar-meta-value"/>
+            </VBox>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane fx:id="contentHost" styleClass="workspace-host"/>
+    </center>
+
+    <bottom>
+        <HBox spacing="12" alignment="CENTER_LEFT" styleClass="statusbar" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="10" right="16" bottom="10" left="16"/>
+            </padding>
+
+            <Label fx:id="statusMessageLabel" text="Shell inicial listo." styleClass="statusbar-text"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="seededAtLabel" text="Seeds en memoria" styleClass="statusbar-text"/>
+            <Separator orientation="VERTICAL" prefHeight="14"/>
+            <Label text="Java target 21" styleClass="statusbar-text"/>
+        </HBox>
+    </bottom>
+</BorderPane>

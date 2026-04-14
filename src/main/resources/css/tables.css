@@ -1,0 +1,96 @@
+.table-view {
+  -fx-background-color: transparent;
+  -fx-border-color: -app-color-border-subtle;
+  -fx-border-width: 1px;
+  -fx-border-radius: 6px;
+  -fx-background-radius: 6px;
+}
+
+.table-view .column-header-background,
+.table-view .filler,
+.table-view .column-header {
+  -fx-background-color: -app-color-primary-dark;
+}
+
+.table-view .column-header .label {
+  -fx-text-fill: -app-color-text-on-primary;
+  -fx-font-size: 12px;
+  -fx-font-weight: bold;
+}
+
+.table-view .column-header:hover {
+  -fx-background-color: -app-color-primary;
+}
+
+.table-view .column-header-background .filler {
+  -fx-background-color: -app-color-primary-dark;
+}
+
+.table-view .column-resize-line {
+  -fx-background-color: -app-color-primary;
+}
+
+.table-row-cell {
+  -fx-background-color: -app-color-bg-surface;
+  -fx-border-color: transparent transparent -app-color-border-subtle transparent;
+  -fx-border-width: 0px 0px 1px 0px;
+}
+
+.table-row-cell:odd {
+  -fx-background-color: -app-color-bg-surface-muted;
+}
+
+.table-row-cell:hover {
+  -fx-background-color: derive(-app-color-bg-surface, -3%);
+}
+
+.table-row-cell:selected {
+  -fx-background-color: -app-color-primary-soft;
+  -fx-border-color: transparent transparent -app-color-primary transparent;
+}
+
+.table-cell {
+  -fx-padding: 8px 10px 8px 10px;
+  -fx-font-size: 12px;
+  -fx-text-fill: -app-color-text-primary;
+}
+
+.table-view .scroll-bar:horizontal,
+.table-view .scroll-bar:vertical {
+  -fx-background-color: -app-color-bg-surface;
+}
+
+.table-view .scroll-bar .thumb {
+  -fx-background-color: -app-color-border-strong;
+  -fx-background-radius: 4px;
+}
+
+.table-view .scroll-bar .thumb:hover {
+  -fx-background-color: -app-color-primary;
+}
+
+.app-table-filter-bar {
+  -fx-background-color: -app-color-bg-surface-muted;
+  -fx-border-color: -app-color-border-subtle;
+  -fx-border-width: 0px 0px 1px 0px;
+  -fx-padding: 8px 12px 8px 12px;
+}
+
+.table-filter-label {
+  -fx-font-size: 11px;
+  -fx-text-fill: -app-color-text-muted;
+  -fx-font-weight: bold;
+}
+
+.table-filter-field {
+  -fx-pref-width: 140px;
+  -fx-font-size: 12px;
+}
+
+.table-view .column-header .arrow {
+  -fx-background-color: -app-color-text-on-primary;
+}
+
+.table-view .column-header:hover .arrow {
+  -fx-background-color: -app-color-primary;
+}
